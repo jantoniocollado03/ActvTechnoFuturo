@@ -26,7 +26,7 @@ public class CsvCentroRepository : ICentroRepository
         {
             if (string.IsNullOrWhiteSpace(p)) continue;
             
-            var partes = p.Split(',');
+            var partes = p.Split(';');
 
             var centro = new Centro()
             {
@@ -41,7 +41,7 @@ public class CsvCentroRepository : ICentroRepository
 
     private void Guardar()
     {
-        var lineas = _centros.Values.Select(x => $"{x.CentroId};{x.Nombre}").ToArray();
+        var lineas = _centros.Values.Select(x => $"{x.Nombre};{x.CentroId};{x.Direccion};{x.Telefono}").ToArray();
         
         File.WriteAllLines(_filePath, lineas);
     }
@@ -70,8 +70,7 @@ public class CsvCentroRepository : ICentroRepository
 
     public Centro ModificarCentro(Centro centro)
     {
-        if (!_centros.ContainsKey(centro.CentroId))
-            throw new Exception("El centro no existe");
+        if (!_centros.ContainsKey(centro.CentroId)) throw new Exception("El centro no existe");
 
         _centros[centro.CentroId] = centro;
         Guardar();
@@ -83,8 +82,8 @@ public class CsvCentroRepository : ICentroRepository
     {
         var eliminado = _centros.Remove(id);
 
-        if (eliminado)
-            Guardar();
+        if (eliminado) Guardar();
+        
 
         return eliminado;
     }

@@ -1,10 +1,18 @@
-namespace TecnoFuturo.Core.Entities;
 
-public abstract class Persona
+
+using MessagePack;
+
+[MessagePackObject]
+public class Persona
 {
+    [Key(0)]
     public string Nif { get; set; } = null!;
+    [Key(1)]
     public string Nombre { get; set; } = null!;
-    public string? Email { get; set; }
-    public string? Direccíon { get; set; }
-    public string? Telefono { get; set; }
+    [Key(2)]
+    public string Direccíon { get; set; }
+    [Key(3)]
+    public string Email { get; set; }
+    [Key(4)]
+    public string Telefono { get; set; }
 }

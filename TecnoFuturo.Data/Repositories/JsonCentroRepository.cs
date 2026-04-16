@@ -39,10 +39,17 @@ public class JsonCentroRepository : ICentroRepository
 
     private void Guardar()
     {
-        var lista = _centros.Values.ToList();
-        
-        var json = JsonSerializer.Serialize(lista, new JsonSerializerOptions{WriteIndented = true});
-        File.WriteAllText(_filePath, json);
+        try
+        {
+            var lista = _centros.Values.ToList();
+
+            var json = JsonSerializer.Serialize(lista, new JsonSerializerOptions { WriteIndented = true });
+            File.WriteAllText(_filePath, json);
+        }
+        catch
+        {
+            
+        }
     }
 
 
@@ -58,6 +65,7 @@ public class JsonCentroRepository : ICentroRepository
 
     public Centro InsertarCentro(Centro centro)
     {
+        
         if (_centros.ContainsKey(centro.CentroId)) throw new Exception("el centro ya existe");
         _centros[centro.CentroId] = centro;
         Guardar();
@@ -75,7 +83,7 @@ public class JsonCentroRepository : ICentroRepository
     public bool BorrarCentro(int id)
     {
         var borrar = _centros.Remove(id);
-        if (borrar)  Guardar();
+        if (borrar) Guardar();
         return borrar;
     }
 }

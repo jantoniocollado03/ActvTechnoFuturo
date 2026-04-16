@@ -37,7 +37,8 @@ public class CentroServicio
             Telefono = configuracionCentro.Value.Telefono ?? "SIN CONFIGURAR",
 
         };
-        _centroRepository.InsertarCentro(_centro);
+        //_centroRepository.InsertarCentro(_centro);
+        if (_centroRepository.ObtenerCentroPorId(_centro.CentroId) == null) _centroRepository.InsertarCentro(_centro);
     }
 
     public void Run()

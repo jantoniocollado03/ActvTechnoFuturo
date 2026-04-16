@@ -49,3 +49,6 @@ C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoF
 C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoFuturo.Console\obj\Debug\net10.0\TecnoFuturo.Console.pdb
 C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoFuturo.Console\obj\Debug\net10.0\TecnoFuturo.Console.genruntimeconfig.cache
 C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoFuturo.Console\obj\Debug\net10.0\ref\TecnoFuturo.Console.dll
+C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoFuturo.Console\bin\Debug\net10.0\TecnoFuturo.Data.dll
+C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoFuturo.Console\bin\Debug\net10.0\TecnoFuturo.Data.pdb
+C:\Users\luchi\Desktop\ejercicio de programacion tecnofuturoi\TecnoFuturo\TecnoFuturo.Console\obj\Debug\net10.0\TecnoFuturo.Console.sourcelink.json

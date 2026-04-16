@@ -1,9 +1,10 @@
 using TecnoFuturo.Core.Helpers;
+using MessagePack;
 
-namespace TecnoFuturo.Core.Entities;
-
+[MessagePackObject]
 public class Profesor : Persona, IInfoDetallada
 {
+    [Key(5)]
     public int CentroId { get; set; }
     
     public string ObtenerFicha()
