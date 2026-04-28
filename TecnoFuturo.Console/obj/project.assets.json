@@ -1704,23 +1704,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\luchi\\.nuget\\packages\\": {},
+    "C:\\Users\\dam1\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
+      "projectUniqueName": "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
       "projectName": "TecnoFuturo.Console",
-      "projectPath": "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
-      "packagesPath": "C:\\Users\\luchi\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Console\\obj\\",
+      "projectPath": "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Console\\TecnoFuturo.Console.csproj",
+      "packagesPath": "C:\\Users\\dam1\\.nuget\\packages\\",
+      "outputPath": "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Console\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\luchi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\dam1\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1729,21 +1729,20 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Core\\TecnoFuturo.Core.csproj": {
-              "projectPath": "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Core\\TecnoFuturo.Core.csproj"
+            "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Core\\TecnoFuturo.Core.csproj": {
+              "projectPath": "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Core\\TecnoFuturo.Core.csproj"
             },
-            "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Data\\TecnoFuturo.Data.csproj": {
-              "projectPath": "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.Data\\TecnoFuturo.Data.csproj"
+            "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Data\\TecnoFuturo.Data.csproj": {
+              "projectPath": "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.Data\\TecnoFuturo.Data.csproj"
             },
-            "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj": {
-              "projectPath": "C:\\Users\\luchi\\Desktop\\ejercicio de programacion tecnofuturoi\\TecnoFuturo\\TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj"
+            "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj": {
+              "projectPath": "E:\\FP DAM\\1º DAM\\ActvTechnoFuturo\\TecnoFuturo.InMemory\\TecnoFuturo.InMemory.csproj"
             }
           }
         }
@@ -1785,7 +1784,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Users\\dam1\\.dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

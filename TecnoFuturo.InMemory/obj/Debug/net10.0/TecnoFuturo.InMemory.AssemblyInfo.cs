@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TecnoFuturo.InMemory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c28d130bb38f0a3b98fe2d65d79f522140bea5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+640f7d0e32d68b0b030f7b87bac25d168ee4e5c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("TecnoFuturo.InMemory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TecnoFuturo.InMemory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
